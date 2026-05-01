@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuevo Distrito</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="/src/style.css">
+  </head>
+  <body>
+   
+    <div id="app" class="glass-panel form-panel">
+      
+      <div class="header-section">
+        <h1>✨ Registrar Nuevo Distrito</h1>
+      </div>
+
+      <form id="form-nuevo-distrito" class="form-container">
+        <div class="form-group">
+            <label for="nom_dis">Nombre del Distrito</label>
+            <input type="text" id="nom_dis" required placeholder="Ej: San Miguel" autocomplete="off"/>
+        </div>
+        
+        <div class="form-group">
+            <label for="cod_postal">Código Postal</label>
+            <input type="text" id="cod_postal" required placeholder="Ej: 15088" autocomplete="off"/>
+        </div>
+
+        <div class="form-group">
+            <label for="supervisor">Supervisor (Se guardará encriptado)</label>
+            <input type="text" id="supervisor" placeholder="Nombre del Supervisor" autocomplete="off"/>
+        </div>
+
+        <div class="form-actions">
+            <button type="button" class="btn-secondary" onclick="window.location.href='index.html'">Cancelar</button>
+            <button type="submit" class="btn-primary">Guardar Distrito</button>
+        </div>
+      </form>
+
+    </div>
+    
+    <script type="module" src="/src/nuevo.js"></script>
+  </body>
+</html>

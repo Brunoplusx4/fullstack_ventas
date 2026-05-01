@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mantenimiento de Distritos</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="/src/style.css">
+  </head>
+  <body>
+   
+    <div id="app" class="glass-panel">
+      
+      <div class="header-section">
+        <div class="logo-container">
+            <img src="/img/bannersenati.jpg" class="logo" alt="Logo SENATI" onerror="this.style.display='none'"/>
+            <h1>Mantenimiento de Distritos</h1>
+        </div>
+        
+        <div class="menu">
+          <button class="nav-btn active" onclick="window.location.href='index.html'">Distritos</button>
+          <button class="nav-btn" onclick="window.location.href='vendedores.html'">Vendedores</button>
+        </div> 
+      </div>
+
+      <div class="controls-section">
+        <div class="search-box">
+          <input type="text" id="buscador" placeholder="🔍 Buscar por ID, Nombre o C.P..." />
+        </div>
+        <button class="btn-primary" onclick="window.location.href='nuevo.html'">+ Nuevo Distrito</button>
+      </div>
+
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Nombre del Distrito</th>
+              <th>Código Postal</th>
+              <th>Supervisor (Encriptado)</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody id="lista-distritos">
+            <!-- Dynamic rows -->
+          </tbody>
+        </table>
+      </div>
+
+      <div class="pagination-section" id="paginacion">
+        <!-- Dynamic pagination controls -->
+      </div>
+      
+    </div>
+
+    <!-- Modal Editar Distrito -->
+    <div class="modal-overlay" id="modal-editar">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2>✏️ Editar Distrito</h2>
+          <button class="close-modal" onclick="cerrarModal()">&times;</button>
+        </div>
+        <form id="form-editar-distrito" class="form-container">
+          <input type="hidden" id="edit_id_dis">
+          <div class="form-group">
+              <label>Nombre del Distrito</label>
+              <input type="text" id="edit_nom_dis" required autocomplete="off"/>
+          </div>
+          <div class="form-group">
+              <label>Código Postal</label>
+              <input type="text" id="edit_cod_postal" required autocomplete="off"/>
+          </div>
+          <div class="form-group">
+              <label>Supervisor</label>
+              <input type="text" id="edit_supervisor" autocomplete="off"/>
+          </div>
+          <div class="form-actions">
+              <button type="button" class="btn-secondary" onclick="cerrarModal()">Cancelar</button>
+              <button type="submit" class="btn-primary">Actualizar</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

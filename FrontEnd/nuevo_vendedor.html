@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuevo Vendedor</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="/src/style.css">
+  </head>
+  <body>
+   
+    <div id="app" class="glass-panel form-panel">
+      
+      <div class="header-section">
+        <h1>👤 Registrar Nuevo Vendedor</h1>
+      </div>
+
+      <form id="form-nuevo-vendedor" class="form-container">
+        <div class="form-group">
+            <label for="nom_ven">Nombre(s)</label>
+            <input type="text" id="nom_ven" required placeholder="Ej: Juan Perez" autocomplete="off"/>
+        </div>
+        
+        <div class="form-group">
+            <label for="ape_ven">Apellidos</label>
+            <input type="text" id="ape_ven" required placeholder="Ej: Lopez" autocomplete="off"/>
+        </div>
+
+        <div class="form-group">
+            <label for="correo">Correo Electrónico</label>
+            <input type="email" id="correo" required placeholder="Ej: juan@gmail.com" autocomplete="off"/>
+        </div>
+
+        <div class="form-group">
+            <label for="id_dis">ID del Distrito</label>
+            <input type="number" id="id_dis" required placeholder="Ej: 1" autocomplete="off"/>
+        </div>
+
+        <div class="form-actions">
+            <button type="button" class="btn-secondary" onclick="window.location.href='vendedores.html'">Cancelar</button>
+            <button type="submit" class="btn-primary">Guardar Vendedor</button>
+        </div>
+      </form>
+
+    </div>
+    
+    <script type="module" src="/src/nuevo_vendedor.js"></script>
+  </body>
+</html>
